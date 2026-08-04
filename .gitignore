@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+test_*.db
+media/uploads/*
+!media/uploads/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+.env
+ecocycle.db
+media/uploads/*
+!media/uploads/.gitkeep

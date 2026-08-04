@@ -1,0 +1,7 @@
+<aside class="sidebar">
+  <a class="{{ 'active' if request.url.path == '/citizen/dashboard' else '' }}" href="/citizen/dashboard">▦ Overview</a>
+  <a class="{{ 'active' if request.url.path == '/citizen/pickups/new' else '' }}" href="/citizen/pickups/new">＋ New pickup</a>
+  <a class="{{ 'active' if request.url.path == '/citizen/pickups' else '' }}" href="/citizen/pickups">📦 My pickups</a>
+  <a class="{{ 'active' if request.url.path == '/citizen/rewards' else '' }}" href="/citizen/rewards">★ Rewards</a>
+  <a class="{{ 'active' if request.url.path == '/citizen/profile' else '' }}" href="/citizen/profile">👤 Profile</a>
+</aside>

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block title %}About | EcoCycle{% endblock %}{% block content %}
+<main><section class="page-hero compact"><div class="container image-feature"><div><span class="eyebrow">About the project</span><h1 class="medium-title">A real full-stack interview project</h1><p class="lead">Built to demonstrate authentication, relational database design, file handling, QR generation, role permissions, status workflows, APIs and deployment readiness.</p></div><img src="/static/images/about-team.svg" alt="EcoCycle team"></div></section>
+<section class="section"><div class="container"><div class="steps-grid">
+<div class="step-card"><div class="step-icon">🔐</div><h3>Security</h3><p>PBKDF2 password hashing, signed sessions, CSRF tokens and role checks.</p></div>
+<div class="step-card"><div class="step-icon">🗄️</div><h3>Database</h3><p>Users, pickups, status history, notifications and contact messages.</p></div>
+<div class="step-card"><div class="step-icon">🔌</div><h3>Backend API</h3><p>Public JSON tracking endpoint and interactive FastAPI documentation.</p></div>
+<div class="step-card"><div class="step-icon">🚀</div><h3>Deployment</h3><p>Dockerfile, Render configuration and platform start commands.</p></div>
+</div></div></section></main>
+{% endblock %}

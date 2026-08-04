@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<defs><linearGradient id="b" x1="0" x2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#edfff7"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="17" stdDeviation="17" flood-opacity=".13"/></filter></defs>
+<rect width="760" height="520" rx="38" fill="url(#b)"/>
+<circle cx="617" cy="103" r="69" fill="#ffe8ae"/>
+<circle cx="118" cy="408" r="74" fill="#d4f4e7"/>
+<g filter="url(#s)"><rect x="260" y="81" width="240" height="356" rx="37" fill="#234b43"/><rect x="330" y="43" width="100" height="49" rx="13" fill="#234b43"/><rect x="289" y="116" width="182" height="285" rx="22" fill="#fff4d8"/></g>
+<path d="M392 150l-61 119h57l-22 89 79-137h-60z" fill="#f2b737"/>
+<g transform="translate(72 82)"><rect width="150" height="104" rx="23" fill="#fff"/><text x="22" y="42" font-family="Arial" font-size="28">⚡</text><text x="22" y="75" font-family="Arial" font-size="17" font-weight="700" fill="#755715">Safe handling</text><text x="22" y="95" font-family="Arial" font-size="12" fill="#7b7158">Separate damaged cells</text></g>
+</svg>

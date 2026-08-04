@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ecocycle-fullstack
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python seed_demo.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ECO_SECRET_KEY
+        generateValue: true
+      - key: ECO_SESSION_HTTPS_ONLY
+        value: true
+      - key: ECO_BASE_URL
+        value: https://your-service.onrender.com

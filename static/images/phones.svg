@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<defs><linearGradient id="b" x1="0" x2="1"><stop stop-color="#e8fff7"/><stop offset="1" stop-color="#edf9ff"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-opacity=".13"/></filter></defs>
+<rect width="760" height="520" rx="38" fill="url(#b)"/>
+<circle cx="615" cy="98" r="66" fill="#c8f1e2"/>
+<circle cx="119" cy="413" r="78" fill="#d8ecff"/>
+<g filter="url(#s)"><rect x="255" y="60" width="250" height="400" rx="47" fill="#184f45"/><rect x="276" y="96" width="208" height="292" rx="22" fill="#dffcf1"/><circle cx="380" cy="423" r="12" fill="#86dfc1"/></g>
+<path d="M324 229c24 39 72 52 112 28" fill="none" stroke="#15a97c" stroke-width="18" stroke-linecap="round"/>
+<path d="M427 181l22 47-51 3" fill="none" stroke="#15a97c" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 215c-24-38-73-49-112-24" fill="none" stroke="#72d9b7" stroke-width="18" stroke-linecap="round"/>
+<path d="M329 263l-22-46 50-3" fill="none" stroke="#72d9b7" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(72 90)"><rect width="160" height="115" rx="24" fill="#fff"/><text x="22" y="47" font-family="Arial" font-size="28">📱</text><text x="22" y="79" font-family="Arial" font-size="18" font-weight="700" fill="#17574a">Phones</text><text x="22" y="101" font-family="Arial" font-size="13" fill="#668179">All brands accepted</text></g>
+</svg>

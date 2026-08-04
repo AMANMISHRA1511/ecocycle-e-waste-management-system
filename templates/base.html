@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>{% block title %}EcoCycle{% endblock %}</title>
+  <meta name="description" content="EcoCycle full-stack e-waste citizen, admin, collector and recycler portal.">
+  <link rel="stylesheet" href="/static/css/style.css">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<div class="top-strip">♻️ Full-stack e-waste management • Secure accounts • Image uploads • Backend QR tracking</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="/"><span class="brand-mark">↻</span> EcoCycle</a>
+    <button class="mobile-toggle" type="button" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a class="{{ 'active' if request.url.path == '/' else '' }}" href="/">Home</a>
+      <a class="{{ 'active' if request.url.path == '/how-it-works' else '' }}" href="/how-it-works">How it works</a>
+      <a class="{{ 'active' if request.url.path == '/track' else '' }}" href="/track">Track pickup</a>
+      <a class="{{ 'active' if request.url.path == '/about' else '' }}" href="/about">About</a>
+      <a class="{{ 'active' if request.url.path == '/contact' else '' }}" href="/contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      {% if user %}
+        <a class="btn btn-soft" href="/dashboard">{{ user.role|title }} portal</a>
+        <a class="btn btn-primary" href="/logout">Log out</a>
+      {% else %}
+        <a class="btn btn-soft" href="/login">Log in</a>
+        <a class="btn btn-primary" href="/register">Register citizen</a>
+      {% endif %}
+    </div>
+  </div>
+</header>
+{% if flash %}
+<div class="flash-wrap"><div class="alert alert-{{ flash.category }}">{{ flash.message }}</div></div>
+{% endif %}
+{% block content %}{% endblock %}
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="/"><span class="brand-mark">↻</span> EcoCycle</a><p>A combined frontend and backend e-waste management platform.</p></div>
+      <div><h4>Citizen</h4><p><a href="/register">Create account</a></p><p><a href="/citizen/pickups/new">Schedule pickup</a></p><p><a href="/track">Track pickup</a></p></div>
+      <div><h4>Portals</h4><p><a href="/admin-portal">Administrator</a></p><p><a href="/collector-portal">Collector</a></p><p><a href="/recycler-portal">Recycler</a></p></div>
+      <div><h4>Developer</h4><p><a href="/docs">REST API docs</a></p><p><a href="/health">Health check</a></p><p><a href="/about">Project details</a></p></div>
+    </div>
+    <div class="copyright">© 2026 EcoCycle. Demo project with FastAPI, SQLAlchemy, SQLite, Jinja2 and QR generation.</div>
+  </div>
+</footer>
+<div id="toast" class="toast"></div>
+<script src="/static/js/app.js"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

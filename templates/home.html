@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}EcoCycle Full-Stack E-Waste Management{% endblock %}
+{% block content %}
+<main>
+<section class="page-hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">● Frontend and backend fully connected</span>
+      <h1>Manage e-waste through one <span>complete digital system.</span></h1>
+      <p class="lead">Citizen registration, secure login, database storage, image uploads, QR generation, pickup tracking, rewards and separate admin, collector and recycler portals.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="/register">Create citizen account →</a><a class="btn btn-outline" href="/login">Open a portal</a></div>
+      <div class="trust-row"><span>✓ SQLite database</span><span>✓ Backend-generated QR</span><span>✓ Role-based portals</span></div>
+    </div>
+    <div class="hero-art"><img src="/static/images/hero-recycling.svg" alt="Professional e-waste recycling platform"><div class="float-card left">🌱 Traceable environmental impact</div><div class="float-card right">✓ Secure backend workflow</div></div>
+  </div>
+</section>
+<section class="section compact-section"><div class="container"><div class="stats-grid">
+  <div class="stat-card"><strong>{{ stats.pickups }}</strong><span>Pickup records</span></div>
+  <div class="stat-card"><strong>{{ stats.recycled }}</strong><span>Fully recycled</span></div>
+  <div class="stat-card"><strong>{{ '%.1f'|format(stats.weight) }} kg</strong><span>Verified recycled weight</span></div>
+  <div class="stat-card"><strong>{{ stats.citizens }}</strong><span>Registered citizens</span></div>
+</div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><div class="kicker">Accepted electronics</div><h2>Professional category-based collection</h2></div><p class="section-copy">Citizens can upload real device images while the portal also includes professional category illustrations.</p></div><div class="category-grid">
+  <article class="category-card"><img src="/static/images/phones.svg" alt="Phones"><div class="category-content"><h3>Phones & tablets</h3><p>Smartphones, tablets, watches and accessories.</p></div></article>
+  <article class="category-card"><img src="/static/images/computers.svg" alt="Computers"><div class="category-content"><h3>Computers & laptops</h3><p>Laptops, desktops, printers, displays and routers.</p></div></article>
+  <article class="category-card"><img src="/static/images/batteries.svg" alt="Batteries"><div class="category-content"><h3>Batteries & chargers</h3><p>Power banks, batteries, adapters and cables.</p></div></article>
+  <article class="category-card"><img src="/static/images/appliances.svg" alt="Appliances"><div class="category-content"><h3>Home appliances</h3><p>Televisions, kitchen devices and home electronics.</p></div></article>
+</div></div></section>
+<section class="section alt"><div class="container image-feature"><img src="/static/images/process.svg" alt="Connected process"><div><div class="kicker">Complete workflow</div><h2>Every portal updates the same database</h2><p class="section-copy">The administrator approves and assigns requests, the collector records verified weight, and the recycler completes processing and credits rewards.</p><div class="check-list">
+<div class="check-item"><span class="check">1</span><div><strong>Citizen creates a request</strong><div class="helper">Details, image, address and QR are stored by the backend.</div></div></div>
+<div class="check-item"><span class="check">2</span><div><strong>Admin assigns a collector</strong><div class="helper">Status changes immediately appear in citizen tracking.</div></div></div>
+<div class="check-item"><span class="check">3</span><div><strong>Recycler closes the lifecycle</strong><div class="helper">Rewards and CO₂ metrics are calculated after verified recycling.</div></div></div>
+</div></div></div></section>
+</main>
+{% endblock %}

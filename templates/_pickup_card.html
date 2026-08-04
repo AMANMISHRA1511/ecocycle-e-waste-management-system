@@ -1,0 +1,29 @@
+<article class="pickup-card">
+  {% if pickup.item_image %}
+    <img class="pickup-image" src="/media/{{ pickup.item_image }}" alt="{{ pickup.item_name }}">
+  {% elif 'Phone' in pickup.category %}
+    <img class="pickup-image" src="/static/images/phones.svg" alt="Phone recycling">
+  {% elif 'Computer' in pickup.category %}
+    <img class="pickup-image" src="/static/images/computers.svg" alt="Computer recycling">
+  {% elif 'Batter' in pickup.category %}
+    <img class="pickup-image" src="/static/images/batteries.svg" alt="Battery recycling">
+  {% else %}
+    <img class="pickup-image" src="/static/images/appliances.svg" alt="Appliance recycling">
+  {% endif %}
+  <div class="pickup-main">
+    <div class="pickup-id">{{ pickup.pickup_id }}</div>
+    <h3>{{ pickup.item_name }} × {{ pickup.quantity }}</h3>
+    <div class="pickup-meta">{{ pickup.category }} • Pickup {{ pickup.preferred_date.strftime('%d %b %Y') }} • {{ '%.1f'|format(pickup.actual_weight or pickup.estimated_weight) }} kg</div>
+    <div class="status-row"><span class="badge badge-{{ pickup.status }}">{{ status_labels[pickup.status] }}</span>{% if pickup.collector %}<span class="muted-small">Collector: {{ pickup.collector.name }}</span>{% endif %}</div>
+    {% if pickup.status != 'rejected' %}
+    <div class="timeline" aria-label="Pickup progress">
+      {% set current = status_order.index(pickup.status) if pickup.status in status_order else 0 %}
+      {% for status in status_order %}<span class="{{ 'done' if loop.index0 <= current else '' }}" title="{{ status_labels[status] }}"></span>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  <div class="pickup-actions">
+    {% if pickup.qr_image %}<a class="btn btn-soft btn-small" href="/media/{{ pickup.qr_image }}" target="_blank">▦ QR code</a>{% endif %}
+    <a class="btn btn-outline btn-small" href="/verify/{{ pickup.pickup_id }}">Verify</a>
+  </div>
+</article>

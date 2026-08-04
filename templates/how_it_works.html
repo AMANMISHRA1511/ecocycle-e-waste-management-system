@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block title %}How It Works | EcoCycle{% endblock %}{% block content %}
+<main><section class="page-hero compact"><div class="container image-feature"><div><span class="eyebrow">Connected lifecycle</span><h1 class="medium-title">How the complete project works</h1><p class="lead">Four roles collaborate through a shared backend and database.</p></div><img src="/static/images/process.svg" alt="EcoCycle lifecycle"></div></section>
+<section class="section"><div class="container"><div class="steps-grid">
+<article class="step-card"><span class="step-number">01</span><div class="step-icon">👤</div><h3>Citizen registration</h3><p>The backend validates the form, hashes the password and stores the citizen profile.</p></article>
+<article class="step-card"><span class="step-number">02</span><div class="step-icon">📦</div><h3>Pickup booking</h3><p>Device details and uploaded images are stored, then a unique pickup ID is generated.</p></article>
+<article class="step-card"><span class="step-number">03</span><div class="step-icon">▦</div><h3>Backend QR</h3><p>The server creates a real QR PNG containing the public verification address.</p></article>
+<article class="step-card"><span class="step-number">04</span><div class="step-icon">♻️</div><h3>Role workflow</h3><p>Admin, collector and recycler update the same request until completion.</p></article>
+</div></div></section></main>
+{% endblock %}
